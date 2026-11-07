@@ -25,7 +25,7 @@ Macro size is 171.95 × 119.835 µm (15 µm halo around analog leaf
 
 ```bash
 pip install cf-ipm
-ipm install CF_POR_SEQ --version 0.2.1
+ipm install CF_POR_SEQ --version 0.2.2
 ```
 
 Use `hdl/gl/CF_POR_SEQ.v` as the customer blackbox, `layout/lef/CF_POR_SEQ.lef`
@@ -102,6 +102,7 @@ a run returns.
 |---|---|---|
 | 0.2.0 | 2026-09-06 | First unpublished wrap draft. Analog leaf `CF_POR_SEQ_core`; customer `CF_POR_SEQ` exposes chip PDN `vpwr`/`vgnd`. |
 | 0.2.1 | 2026-09-26 | Core fill-exclude covers so fillgen does not overwrite the analog. Ideal behavioral model for functional sim. |
+| 0.2.2 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block. |
 
 ## Limitations and Open Issues
 
